@@ -1,6 +1,14 @@
 # Remotion Product Launch Video
 
 <p align="center">
+  <img src="./demo/demo.gif" alt="Demo" width="800">
+</p>
+
+<p align="center">
+  <em>Demo video for illustration purposes only, not investment advice.</em>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Remotion-4.0-blue?style=flat-square" alt="Remotion">
   <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react" alt="React">
   <img src="https://img.shields.io/badge/TypeScript-5.9-3178C6?style=flat-square&logo=typescript" alt="TypeScript">

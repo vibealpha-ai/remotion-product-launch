@@ -11,6 +11,7 @@ out/
 *.webm
 *.mov
 *.gif
+!demo/*.gif
 
 # Environment variables
 .env
